@@ -1,0 +1,28 @@
+import java.util.Scanner;
+
+public class LoginValidation {
+    public static void main(String[] args) {
+
+        // Hardcoded valid credentials
+        String validUsername = "admin";
+        String validPassword = "admin123";
+
+        Scanner sc = new Scanner(System.in);
+
+        // Accept user input
+        System.out.print("Enter Username: ");
+        String username = sc.nextLine();
+
+        System.out.print("Enter Password: ");
+        String password = sc.nextLine();
+
+        // Validate credentials
+        if (username.equals(validUsername) && password.equals(validPassword)) {
+            System.out.println("Login Successful");
+        } else {
+            System.out.println("Access Denied");
+        }
+
+        sc.close();
+    }
+}
